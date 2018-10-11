@@ -6,3 +6,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 Date      | Title
 ----------|---------------------------
 2018-10-11| [Lorem ipsum dolor sit amet](https://github.com/pichuan/config-files/wiki/Lorem-ipsum-dolor-sit-amet)
+2018-10-11| [Excepteur sint occaecat](https://github.com/pichuan/config-files/wiki/Lorem-ipsum-dolor-sit-amet)
